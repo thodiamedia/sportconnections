@@ -83,7 +83,7 @@
     "karma-jasmine-html-reporter": "^2.1.0",
     "protractor": "~7.0.0",
     "ts-node": "~10.9.2",
-    "webpack-bundle-analyzer": "^4.10.1"
+    "webpack-bundle-analyzer": "^5.0.1"
   },
   "engines": {
     "node": "v18.13.0",
